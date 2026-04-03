@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parapente Maroc | Vols Tandem à Lalla Takerkoust</title>
+  <meta name="description" content="Vivez l’expérience du parapente en tandem à Lalla Takerkoust. Réservation rapide, packs découverte & premium, contact WhatsApp." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0b1020" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Parapente Maroc | Vols Tandem à Lalla Takerkoust" />
+  <meta property="og:description" content="Une expérience premium, en toute sécurité. Réservez votre vol en 1 minute via WhatsApp." />
+  <meta property="og:url" content="/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --bg0:#070a12;
+      --bg1:#0b1020;
+      --card:rgba(255,255,255,.06);
+      --card2:rgba(255,255,255,.08);
+      --stroke:rgba(255,255,255,.12);
+      --text:#eaf0ff;
+      --muted:rgba(234,240,255,.72);
+      --muted2:rgba(234,240,255,.55);
+      --brand:#6ee7ff;
+      --brand2:#a78bfa;
+      --ok:#2ef2a1;
+      --warn:#ffd166;
+      --danger:#ff4d6d;
+      --shadow: 0 30px 80px rgba(0,0,0,.55);
+      --shadow2: 0 18px 50px rgba(0,0,0,.45);
+      --radius: 18px;
+      --radius2: 26px;
+      --max: 1180px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      color:var(--text);
+      font-family:"Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(1200px 800px at 10% -10%, rgba(110,231,255,.20), transparent 50%),
+        radial-gradient(900px 700px at 95% 15%, rgba(167,139,250,.18), transparent 45%),
+        radial-gradient(900px 800px at 20% 110%, rgba(46,242,161,.14), transparent 50%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      overflow-x:hidden;
+    }
+
+    a{color:inherit}
+    .container{max-width:var(--max); margin:0 auto; padding:0 20px}
+    .pill{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:10px 14px;
+      border:1px solid var(--stroke);
+      border-radius:999px;
+      background:rgba(255,255,255,.04);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+      font-size:13px;
+      color:var(--muted);
+      letter-spacing:.2px;
+    }
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--ok); box-shadow:0 0 18px rgba(46,242,161,.6)}
+
+    .nav{
+      position:fixed; left:0; right:0; top:0;
+      z-index:50;
+      background:rgba(7,10,18,.55);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .nav-inner{display:flex; align-items:center; justify-content:space-between; gap:14px; padding:14px 0}
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      text-decoration:none;
+      font-family:"Outfit", system-ui, sans-serif;
+      letter-spacing:.3px;
+    }
+    .brand-mark{
+      width:38px; height:38px; border-radius:12px;
+      background:
+        radial-gradient(12px 12px at 30% 35%, rgba(255,255,255,.9), transparent 70%),
+        conic-gradient(from 220deg, var(--brand), var(--brand2), var(--ok), var(--brand));
+      box-shadow: 0 18px 40px rgba(0,0,0,.5);
+      border:1px solid rgba(255,255,255,.12);
+    }
+    .brand strong{font-size:15px}
+    .brand span{display:block; font-size:12px; color:var(--muted2); margin-top:1px}
+
+    .nav-links{
+      display:flex; align-items:center; gap:16px;
+    }
+    .nav-links a{
+      text-decoration:none;
+      color:var(--muted);
+      font-size:13px;
+      padding:10px 10px;
+      border-radius:12px;
+      transition: .2s ease;
+    }
+    .nav-links a:hover{color:var(--text); background:rgba(255,255,255,.06)}
+
+    .nav-cta{display:flex; align-items:center; gap:10px}
+    .lang{
+      display:inline-flex; align-items:center; gap:8px;
+      border:1px solid rgba(255,255,255,.10);
+      background:rgba(255,255,255,.04);
+      border-radius:999px;
+      padding:8px 10px;
+    }
+    .lang button{
+      appearance:none;
+      border:0;
+      background:transparent;
+      color:var(--muted);
+      font-weight:700;
+      letter-spacing:.3px;
+      padding:8px 10px;
+      border-radius:999px;
+      cursor:pointer;
+      transition:.2s ease;
+      font-size:12px;
+    }
+    .lang button[aria-pressed="true"]{background:rgba(255,255,255,.10); color:var(--text)}
+    .lang button:hover{color:var(--text)}
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      text-decoration:none;
+      border-radius:999px;
+      padding:12px 16px;
+      font-weight:800;
+      letter-spacing:.2px;
+      border:1px solid rgba(255,255,255,.10);
+      background:rgba(255,255,255,.06);
+      color:var(--text);
+      box-shadow: 0 14px 34px rgba(0,0,0,.35);
+      transition:.2s ease;
+      font-size:13px;
+      white-space:nowrap;
+    }
+    .btn:hover{transform: translateY(-1px); background:rgba(255,255,255,.09)}
+    .btn-primary{
+      border-color: rgba(110,231,255,.22);
+      background:
+        radial-gradient(120px 120px at 10% 20%, rgba(255,255,255,.22), transparent 55%),
+        linear-gradient(135deg, rgba(110,231,255,.22), rgba(167,139,250,.20));
+    }
+    .btn-whatsapp{
+      border-color: rgba(46,242,161,.22);
+      background:
+        radial-gradient(120px 120px at 10% 20%, rgba(255,255,255,.22), transparent 55%),
+        linear-gradient(135deg, rgba(46,242,161,.22), rgba(110,231,255,.18));
+    }
+
+    .hero{
+      position:relative;
+      padding: 120px 0 54px;
+      overflow:hidden;
+    }
+    .hero::before{
+      content:"";
+      position:absolute; inset:-1px;
+      background:
+        radial-gradient(650px 420px at 18% 20%, rgba(110,231,255,.20), transparent 55%),
+        radial-gradient(700px 540px at 78% 18%, rgba(167,139,250,.16), transparent 60%),
+        linear-gradient(180deg, rgba(255,255,255,.03), transparent 30%);
+      pointer-events:none;
+    }
+    .hero-grid{
+      position:absolute; inset:-120px -40px auto -40px; height:460px;
+      background-image:
+        linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px);
+      background-size: 60px 60px;
+      opacity:.08;
+      transform: perspective(700px) rotateX(58deg);
+      transform-origin: top;
+      pointer-events:none;
+    }
+    .hero-inner{position:relative; display:grid; grid-template-columns: 1.15fr .85fr; gap:34px; align-items:center}
+    .hero h1{
+      margin:14px 0 10px;
+      font-size: clamp(34px, 4.2vw, 56px);
+      line-height:1.03;
+      letter-spacing:-.8px;
+      font-family:"Outfit", system-ui, sans-serif;
+    }
+    .hero h1 .grad{
+      background: linear-gradient(135deg, var(--brand), var(--brand2), var(--ok));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+    .hero p{
+      margin:0;
+      color:var(--muted);
+      font-size:16px;
+      line-height:1.7;
+      max-width: 56ch;
+    }
+    .hero-actions{display:flex; gap:12px; flex-wrap:wrap; margin-top:18px}
+    .hero-highlights{
+      display:grid; grid-template-columns: repeat(3, minmax(0,1fr));
+      gap:12px;
+      margin-top:22px;
+    }
+    .mini{
+      background: rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.10);
+      border-radius: 16px;
+      padding:12px 12px;
+      box-shadow: 0 12px 34px rgba(0,0,0,.30);
+      backdrop-filter: blur(12px);
+    }
+    .mini b{display:block; font-size:12px; color:var(--muted2)}
+    .mini strong{display:block; margin-top:6px; font-size:14px}
+
+    .hero-card{
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius2);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+    .hero-card::before{
+      content:"";
+      position:absolute; inset:-60px -40px auto -40px; height:220px;
+      background:
+        radial-gradient(170px 170px at 18% 40%, rgba(46,242,161,.22), transparent 70%),
+        radial-gradient(220px 220px at 78% 30%, rgba(110,231,255,.20), transparent 70%),
+        radial-gradient(220px 220px at 58% 110%, rgba(167,139,250,.18), transparent 70%);
+      pointer-events:none;
+      filter: blur(0px);
+    }
+    .hero-card-inner{position:relative; padding:20px}
+    .hero-card-top{
+      display:flex; align-items:flex-start; justify-content:space-between; gap:10px;
+    }
+    .badge{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:10px 12px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(0,0,0,.25);
+      color:var(--muted);
+      font-size:12px;
+      backdrop-filter: blur(12px);
+    }
+    .badge .star{color: var(--warn)}
+    .hero-card h3{
+      margin:12px 0 0;
+      font-size:16px;
+      font-family:"Outfit", system-ui, sans-serif;
+      letter-spacing:.2px;
+    }
+    .hero-card p{margin:8px 0 0; color:var(--muted); line-height:1.65; font-size:13px}
+    .hero-card-list{
+      margin:16px 0 0; padding:0; list-style:none;
+      display:grid; gap:10px;
+    }
+    .hero-card-list li{
+      display:flex; gap:10px; align-items:flex-start;
+      padding:12px 12px;
+      border-radius:16px;
+      background: rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.10);
+    }
+    .check{
+      width:22px; height:22px; border-radius:8px;
+      background: linear-gradient(135deg, rgba(46,242,161,.22), rgba(110,231,255,.18));
+      border:1px solid rgba(255,255,255,.14);
+      display:inline-flex; align-items:center; justify-content:center;
+      flex:0 0 auto;
+      box-shadow: 0 10px 24px rgba(0,0,0,.30);
+    }
+    .check svg{width:14px;height:14px; fill:var(--text)}
+    .hero-card-list b{display:block; font-size:12px}
+    .hero-card-list span{display:block; font-size:12px; color:var(--muted2); margin-top:2px}
+
+    .section{padding:64px 0}
+    .section-title{display:flex; align-items:flex-end; justify-content:space-between; gap:14px; margin-bottom:22px}
+    .section-title h2{
+      margin:0;
+      font-size: 26px;
+      font-family:"Outfit", system-ui, sans-serif;
+      letter-spacing:-.2px;
+    }
+    .section-title p{
+      margin:0;
+      color:var(--muted);
+      max-width: 56ch;
+      line-height:1.65;
+      font-size:13px;
+    }
+
+    .grid-3{display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap:14px}
+    .grid-2{display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap:14px}
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.10);
+      border-radius: var(--radius);
+      padding:18px;
+      box-shadow: var(--shadow2);
+      backdrop-filter: blur(12px);
+      position:relative;
+      overflow:hidden;
+    }
+    .card::before{
+      content:"";
+      position:absolute; inset:-80px -80px auto auto;
+      width:220px; height:220px;
+      background: radial-gradient(circle at 30% 30%, rgba(110,231,255,.18), transparent 60%);
+      pointer-events:none;
+    }
+    .card h3{margin:0; font-size:16px; font-family:"Outfit", system-ui, sans-serif}
+    .card p{margin:10px 0 0; color:var(--muted); line-height:1.65; font-size:13px}
+    .meta{margin-top:14px; display:flex; flex-wrap:wrap; gap:8px}
+    .tag{
+      font-size:12px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(0,0,0,.18);
+      color:var(--muted2);
+    }
+
+    .pricing{display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap:14px}
+    .plan{padding:18px; border-radius: var(--radius2); border:1px solid rgba(255,255,255,.12); background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03)); box-shadow: var(--shadow)}
+    .plan.featured{border-color: rgba(110,231,255,.24); background: linear-gradient(180deg, rgba(110,231,255,.10), rgba(167,139,250,.06));}
+    .plan-top{display:flex; align-items:flex-start; justify-content:space-between; gap:10px}
+    .plan h3{margin:0; font-family:"Outfit", system-ui, sans-serif}
+    .price{margin-top:10px; font-size:26px; font-weight:900; letter-spacing:-.5px}
+    .price small{font-size:12px; color:var(--muted2); font-weight:700}
+    .plan ul{margin:12px 0 0; padding:0; list-style:none; display:grid; gap:10px}
+    .plan li{display:flex; gap:10px; align-items:flex-start; color:var(--muted); font-size:13px; line-height:1.55}
+    .plan .cta{margin-top:14px; display:flex; gap:10px; flex-wrap:wrap}
+    .plan .note{margin-top:12px; color:var(--muted2); font-size:12px; line-height:1.55}
+
+    .split{display:grid; grid-template-columns: 1fr 1fr; gap:14px; align-items:start}
+    .form{
+      display:grid;
+      gap:12px;
+      margin-top:4px;
+    }
+    .field{display:grid; gap:6px}
+    label{font-size:12px; color:var(--muted2); font-weight:700; letter-spacing:.2px}
+    input, select, textarea{
+      width:100%;
+      border-radius: 14px;
+      padding:12px 12px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(0,0,0,.20);
+      color:var(--text);
+      outline:none;
+      font-size:14px;
+      transition:.2s ease;
+    }
+    textarea{min-height:110px; resize:vertical}
+    input:focus, select:focus, textarea:focus{border-color: rgba(110,231,255,.35); box-shadow:0 0 0 4px rgba(110,231,255,.08)}
+    .form-row{display:grid; grid-template-columns: 1fr 1fr; gap:12px}
+    .form-actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:6px}
+    .hint{font-size:12px; color:var(--muted2); line-height:1.55}
+    .alert{
+      display:none;
+      border:1px solid rgba(46,242,161,.18);
+      background: rgba(46,242,161,.08);
+      border-radius: 16px;
+      padding:12px 12px;
+      color: rgba(234,240,255,.88);
+    }
+    .alert strong{display:block; font-family:"Outfit", system-ui, sans-serif}
+    .alert span{display:block; margin-top:4px; color:var(--muted)}
+
+    .faq{display:grid; gap:12px}
+    details{
+      border:1px solid rgba(255,255,255,.10);
+      border-radius: 16px;
+      background: rgba(255,255,255,.04);
+      padding: 12px 14px;
+      box-shadow: 0 12px 34px rgba(0,0,0,.25);
+    }
+    summary{
+      cursor:pointer;
+      font-weight:800;
+      letter-spacing:.2px;
+      color: var(--text);
+      font-size:14px;
+      font-family:"Outfit", system-ui, sans-serif;
+    }
+    details p{margin:10px 0 0; color:var(--muted); line-height:1.65; font-size:13px}
+
+    .footer{
+      padding: 34px 0 54px;
+      border-top:1px solid rgba(255,255,255,.08);
+      background: rgba(0,0,0,.12);
+    }
+    .footer-grid{display:grid; grid-template-columns: 1.2fr .8fr; gap:14px}
+    .footer small{color:var(--muted2)}
+    .list{margin:10px 0 0; padding:0; list-style:none; display:grid; gap:8px}
+    .list a{text-decoration:none; color:var(--muted)}
+    .list a:hover{color:var(--text)}
+    .line{height:1px; background: rgba(255,255,255,.10); margin:14px 0}
+
+    .float-wa{
+      position:fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index:60;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+    }
+    .float-wa a{
+      text-decoration:none;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      width:54px;
+      height:54px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(46,242,161,.28), rgba(110,231,255,.20));
+      border:1px solid rgba(255,255,255,.14);
+      box-shadow: 0 18px 50px rgba(0,0,0,.45);
+      backdrop-filter: blur(14px);
+      transition:.2s ease;
+    }
+    .float-wa a:hover{transform: translateY(-2px)}
+    .float-wa svg{width:22px;height:22px; fill: var(--text)}
+
+    .mobile-toggle{display:none}
+    @media (max-width: 980px){
+      .hero-inner{grid-template-columns: 1fr; gap:18px}
+      .hero-highlights{grid-template-columns: 1fr; gap:10px}
+      .grid-3{grid-template-columns: 1fr}
+      .grid-2{grid-template-columns: 1fr}
+      .pricing{grid-template-columns: 1fr}
+      .split{grid-template-columns: 1fr}
+      .footer-grid{grid-template-columns: 1fr}
+      .nav-links{display:none}
+      .mobile-toggle{
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+        width:44px;
+        height:44px;
+        border-radius: 14px;
+        border:1px solid rgba(255,255,255,.10);
+        background: rgba(255,255,255,.05);
+        color: var(--text);
+        cursor:pointer;
+      }
+    }
+
+    .drawer{
+      position:fixed; inset:0;
+      z-index:80;
+      display:none;
+    }
+    .drawer[aria-hidden="false"]{display:block}
+    .drawer-backdrop{
+      position:absolute; inset:0;
+      background: rgba(0,0,0,.55);
+      backdrop-filter: blur(6px);
+    }
+    .drawer-panel{
+      position:absolute;
+      right:0; top:0; bottom:0;
+      width:min(360px, 92vw);
+      background: rgba(9,12,22,.92);
+      border-left:1px solid rgba(255,255,255,.10);
+      padding:16px;
+      box-shadow: var(--shadow);
+    }
+    .drawer-panel header{display:flex; align-items:center; justify-content:space-between; gap:12px}
+    .drawer-panel nav{position:static; background:transparent; border:0; padding:0; backdrop-filter:none}
+    .drawer-panel .menu{display:grid; gap:8px; margin-top:12px}
+    .drawer-panel .menu a{
+      text-decoration:none;
+      padding:12px 12px;
+      border-radius: 14px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      color: var(--text);
+      font-weight:800;
+      font-family:"Outfit", system-ui, sans-serif;
+      letter-spacing:.2px;
+    }
+    .drawer-panel .menu a:hover{background: rgba(255,255,255,.08)}
+    .drawer-panel .close{
+      width:44px; height:44px; border-radius: 14px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      color: var(--text);
+      cursor:pointer;
+    }
+  </style>
+</head>
+<body>
+  <header class="nav" role="banner">
+    <div class="container">
+      <div class="nav-inner">
+        <a class="brand" href="#home" aria-label="Accueil">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>
+            <strong data-i18n="brand.name">Parapente Maroc</strong>
+            <span data-i18n="brand.tagline">Vols tandem premium · Lalla Takerkoust</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Navigation principale">
+          <a href="#experiences" data-i18n="nav.experiences">Expériences</a>
+          <a href="#packs" data-i18n="nav.packs">Packs</a>
+          <a href="#booking" data-i18n="nav.booking">Réserver</a>
+          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="nav-cta">
+          <div class="lang" role="group" aria-label="Langue">
+            <button type="button" id="langFr" aria-pressed="true">FR</button>
+            <button type="button" id="langEn" aria-pressed="false">EN</button>
+          </div>
+          <a class="btn btn-whatsapp" id="navWhatsapp" href="#" target="_blank" rel="noopener" data-i18n="nav.whatsapp">WhatsApp</a>
+          <button class="mobile-toggle" id="openDrawer" aria-label="Menu">☰</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <header>
+        <div class="pill"><span class="dot"></span><span data-i18n="drawer.ready">Réservation rapide</span></div>
+        <button class="close" id="closeDrawer" aria-label="Fermer">✕</button>
+      </header>
+      <div class="menu">
+        <a href="#experiences" data-i18n="nav.experiences">Expériences</a>
+        <a href="#packs" data-i18n="nav.packs">Packs</a>
+        <a href="#booking" data-i18n="nav.booking">Réserver</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="line"></div>
+      <a class="btn btn-whatsapp" id="drawerWhatsapp" href="#" target="_blank" rel="noopener" style="width:100%" data-i18n="cta.whatsappNow">Contacter sur WhatsApp</a>
+    </div>
+  </div>
+
+  <main id="home" class="hero" role="main">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <section>
+          <div class="pill">
+            <span class="dot"></span>
+            <span data-i18n="hero.pill">Sécurité · Encadrement · Sensations</span>
+          </div>
+
+          <h1>
+            <span data-i18n="hero.h1a">Volez au-dessus de</span>
+            <span class="grad" data-i18n="hero.h1b">Lalla Takerkoust</span><span data-i18n="hero.h1c">.</span>
+          </h1>
+          <p data-i18n="hero.lead">
+            Découvrez une expérience de parapente en tandem, pensée comme une prestation premium : briefing clair, pilotage fluide, et souvenir inoubliable.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking" data-i18n="cta.book">Réserver une séance</a>
+            <a class="btn btn-whatsapp" id="heroWhatsapp" href="#" target="_blank" rel="noopener" data-i18n="cta.whatsappNow">Contacter sur WhatsApp</a>
+            <a class="btn" id="mapLink" href="#" target="_blank" rel="noopener" data-i18n="cta.map">Voir l’adresse</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="mini">
+              <b data-i18n="hero.hl1t">Lieu</b>
+              <strong>Lalla Takerkoust</strong>
+            </div>
+            <div class="mini">
+              <b data-i18n="hero.hl2t">Support</b>
+              <strong data-i18n="hero.hl2v">FR / EN</strong>
+            </div>
+            <div class="mini">
+              <b data-i18n="hero.hl3t">Réservation</b>
+              <strong data-i18n="hero.hl3v">WhatsApp en 1 minute</strong>
+            </div>
+          </div>
+        </section>
+
+        <aside class="hero-card" aria-label="Aperçu">
+          <div class="hero-card-inner">
+            <div class="hero-card-top">
+              <div class="badge">
+                <span class="star" aria-hidden="true">★</span>
+                <span data-i18n="hero.cardBadge">Service premium</span>
+              </div>
+              <div class="badge">
+                <span aria-hidden="true">⛰️</span>
+                <span data-i18n="hero.cardLoc">Atlas · Lac</span>
+              </div>
+            </div>
+            <h3 data-i18n="hero.cardTitle">Ce que vous obtenez</h3>
+            <p data-i18n="hero.cardDesc">
+              Une expérience claire, rassurante et spectaculaire, conçue pour les débutants comme pour les amateurs de sensations.
+            </p>
+            <ul class="hero-card-list">
+              <li>
+                <span class="check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M9.0 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
+                </span>
+                <div>
+                  <b data-i18n="hero.li1t">Briefing rapide & simple</b>
+                  <span data-i18n="hero.li1d">Tout est expliqué en 2 minutes, sans stress.</span>
+                </div>
+              </li>
+              <li>
+                <span class="check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M9.0 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
+                </span>
+                <div>
+                  <b data-i18n="hero.li2t">Packs flexibles</b>
+                  <span data-i18n="hero.li2d">Découverte, Premium, options photos/vidéos.</span>
+                </div>
+              </li>
+              <li>
+                <span class="check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M9.0 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
+                </span>
+                <div>
+                  <b data-i18n="hero.li3t">Réservation instantanée</b>
+                  <span data-i18n="hero.li3d">WhatsApp pré-rempli avec votre demande.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <section id="experiences" class="section" aria-label="Expériences">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2 data-i18n="exp.title">Expériences</h2>
+          <p data-i18n="exp.desc">Choisissez votre style de vol : découverte douce, panorama, ou sensations plus dynamiques (selon conditions météo).</p>
+        </div>
+        <div class="pill"><span class="dot"></span><span data-i18n="exp.pill">Briefing + équipement inclus</span></div>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3 data-i18n="exp.c1t">Vol Découverte</h3>
+          <p data-i18n="exp.c1d">Idéal pour une première fois : mise en confiance, vol stable, vue sur le lac et l’Atlas.</p>
+          <div class="meta">
+            <span class="tag" data-i18n="exp.c1tag1">Débutant</span>
+            <span class="tag" data-i18n="exp.c1tag2">Panorama</span>
+            <span class="tag" data-i18n="exp.c1tag3">Calme</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3 data-i18n="exp.c2t">Vol Panorama</h3>
+          <p data-i18n="exp.c2d">Plus de temps en l’air pour profiter des paysages. Parfait pour photos/vidéos et souvenirs.</p>
+          <div class="meta">
+            <span class="tag" data-i18n="exp.c2tag1">Souvenir</span>
+            <span class="tag" data-i18n="exp.c2tag2">Photo/vidéo</span>
+            <span class="tag" data-i18n="exp.c2tag3">Confort</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3 data-i18n="exp.c3t">Vol Sensations</h3>
+          <p data-i18n="exp.c3d">Pour ceux qui veulent plus d’intensité : manœuvres douces et sensations, selon météo et sécurité.</p>
+          <div class="meta">
+            <span class="tag" data-i18n="exp.c3tag1">Dynamique</span>
+            <span class="tag" data-i18n="exp.c3tag2">Adrénaline</span>
+            <span class="tag" data-i18n="exp.c3tag3">Sécurisé</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="packs" class="section" aria-label="Packs">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2 data-i18n="packs.title">Packs & tarifs</h2>
+          <p data-i18n="packs.desc">Tarifs indicatifs (à confirmer). Vous pouvez réserver maintenant, et ajuster le pack/prix ensuite.</p>
+        </div>
+      </div>
+
+      <div class="pricing">
+        <article class="plan">
+          <div class="plan-top">
+            <div>
+              <h3 data-i18n="packs.p1t">Découverte</h3>
+              <div class="price">499 DH <small data-i18n="packs.from">à partir de</small></div>
+            </div>
+            <div class="badge"><span aria-hidden="true">⛰️</span><span data-i18n="packs.bestFor1">Première fois</span></div>
+          </div>
+          <ul>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.0 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span data-i18n="packs.p1li1">Briefing + équipement</span></li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.0 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span data-i18n="packs.p1li2">Vol ~10–15 min (selon conditions)</span></li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.0 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span data-i18n="packs.p1li3">Option photo/vidéo</span></li>
+          </ul>
+          <div class="cta">
+            <a class="btn btn-primary" href="#booking" data-plan="decouverte" data-i18n="packs.choose">Choisir</a>
+            <a class="btn btn-whatsapp wa-plan" href="#" data-plan="decouverte" target="_blank" rel="noopener" data-i18n="packs.ask">Demander</a>
+          </div>
+          <div class="note" data-i18n="packs.note">Les prix peuvent varier selon saison, disponibilité et options.</div>
+        </article>
+
+        <article class="plan featured">
+          <div class="plan-top">
+            <div>
+              <h3 data-i18n="packs.p2t">Premium</h3>
+              <div class="price">799 DH <small data-i18n="packs.from">à partir de</small></div>
+            </div>
+            <div class="badge"><span class="star" aria-hidden="true">★</span><span data-i18n="packs.bestFor2">Meilleur choix</span></div>
+          </div>
+          <ul>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.0 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span data-i18n="packs.p2li1">Vol ~20–30 min (selon conditions)</span></li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.0 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span data-i18n="packs.p2li2">Photos incluses</span></li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.0 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span data-i18n="packs.p2li3">Option vidéo HD</span></li>
+          </ul>
+          <div class="cta">
+            <a class="btn btn-primary" href="#booking" data-plan="premium" data-i18n="packs.choose">Choisir</a>
+            <a class="btn btn-whatsapp wa-plan" href="#" data-plan="premium" target="_blank" rel="noopener" data-i18n="packs.ask">Demander</a>
+          </div>
+          <div class="note" data-i18n="packs.note2">Idéal pour un cadeau, une date spéciale ou un souvenir premium.</div>
+        </article>
+
+        <article class="plan">
+          <div class="plan-top">
+            <div>
+              <h3 data-i18n="packs.p3t">VIP Sunset</h3>
+              <div class="price">1190 DH <small data-i18n="packs.from">à partir de</small></div>
+            </div>
+            <div class="badge"><span aria-hidden="true">🌅</span><span data-i18n="packs.bestFor3">Coucher de soleil</span></div>
+          </div>
+          <ul>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.0 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span data-i18n="packs.p3li1">Créneau prioritaire (selon météo)</span></li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.0 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span data-i18n="packs.p3li2">Photo + vidéo incluses</span></li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.0 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span data-i18n="packs.p3li3">Accompagnement premium</span></li>
+          </ul>
+          <div class="cta">
+            <a class="btn btn-primary" href="#booking" data-plan="vip" data-i18n="packs.choose">Choisir</a>
+            <a class="btn btn-whatsapp wa-plan" href="#" data-plan="vip" target="_blank" rel="noopener" data-i18n="packs.ask">Demander</a>
+          </div>
+          <div class="note" data-i18n="packs.note3">Sous réserve de disponibilité et conditions météo.</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" class="section" aria-label="Réservation">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2 data-i18n="booking.title">Réserver une séance</h2>
+          <p data-i18n="booking.desc">Remplissez le formulaire, puis envoyez votre demande sur WhatsApp en un clic (message pré-rempli).</p>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="card">
+          <h3 data-i18n="booking.formTitle">Votre demande</h3>
+          <div class="alert" id="bookingAlert" role="status" aria-live="polite">
+            <strong data-i18n="booking.alertTitle">Parfait — demande prête.</strong>
+            <span data-i18n="booking.alertDesc">Cliquez sur WhatsApp pour envoyer le message pré-rempli.</span>
+          </div>
+          <form class="form" id="bookingForm">
+            <div class="form-row">
+              <div class="field">
+                <label for="fullName" data-i18n="form.name">Nom complet</label>
+                <input id="fullName" name="fullName" autocomplete="name" placeholder="Ex: Sara El Idrissi" required />
+              </div>
+              <div class="field">
+                <label for="phone" data-i18n="form.phone">Téléphone</label>
+                <input id="phone" name="phone" autocomplete="tel" placeholder="Ex: +2126..." required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="date" data-i18n="form.date">Date souhaitée</label>
+                <input id="date" name="date" type="date" required />
+              </div>
+              <div class="field">
+                <label for="time" data-i18n="form.time">Heure souhaitée</label>
+                <input id="time" name="time" type="time" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="participants" data-i18n="form.participants">Participants</label>
+                <select id="participants" name="participants" required>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4+">4+</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="plan" data-i18n="form.plan">Pack</label>
+                <select id="plan" name="plan" required>
+                  <option value="decouverte" data-i18n="plan.decouverte">Découverte</option>
+                  <option value="premium" data-i18n="plan.premium">Premium</option>
+                  <option value="vip" data-i18n="plan.vip">VIP Sunset</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message" data-i18n="form.message">Message</label>
+              <textarea id="message" name="message" placeholder="Infos utiles: poids approximatif, expérience, questions..."></textarea>
+              <div class="hint" data-i18n="booking.hint">Astuce: si vous n’êtes pas sûr du pack, choisissez “Premium” et on ajuste après.</div>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit" data-i18n="booking.prepare">Préparer le message</button>
+              <a class="btn btn-whatsapp" id="bookingWhatsapp" href="#" target="_blank" rel="noopener" data-i18n="booking.sendWhatsApp">Envoyer sur WhatsApp</a>
+              <a class="btn" id="bookingEmail" href="#" data-i18n="booking.sendEmail">Envoyer par email</a>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="booking.whatNextTitle">Comment ça se passe ?</h3>
+          <p data-i18n="booking.whatNextDesc">
+            Après réception de votre demande, nous confirmons rapidement la météo, le créneau et le point de rendez-vous. Votre sécurité est prioritaire.
+          </p>
+          <div class="meta">
+            <span class="tag" data-i18n="booking.step1">1) Demande</span>
+            <span class="tag" data-i18n="booking.step2">2) Confirmation</span>
+            <span class="tag" data-i18n="booking.step3">3) Briefing</span>
+            <span class="tag" data-i18n="booking.step4">4) Vol</span>
+          </div>
+          <div class="line"></div>
+          <p class="hint" data-i18n="booking.notice">
+            Les horaires peuvent bouger selon le vent. Nous proposons toujours une alternative (créneau différent ou autre jour).
+          </p>
+          <div class="line"></div>
+          <div class="hint">
+            <b data-i18n="booking.contactQuick">Contact rapide</b><br />
+            <span>WhatsApp: <a href="#" id="inlineWhatsapp" target="_blank" rel="noopener">+212 719 864 853</a></span><br />
+            <span>Email: <a href="mailto:parapantmaroc@gmail.com">parapantmaroc@gmail.com</a></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section" aria-label="FAQ">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2 data-i18n="faq.title">FAQ</h2>
+          <p data-i18n="faq.desc">Questions fréquentes avant de réserver. Pour une réponse immédiate, WhatsApp est le plus rapide.</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary data-i18n="faq.q1">Est-ce que c’est sûr ?</summary>
+          <p data-i18n="faq.a1">La sécurité est la priorité. Le vol dépend des conditions météo et se fait uniquement si les conditions sont adaptées.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q2">Dois-je avoir de l’expérience ?</summary>
+          <p data-i18n="faq.a2">Non. Le vol se fait en tandem avec un pilote. Un briefing simple vous explique tout avant le décollage.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q3">Et si la météo n’est pas bonne ?</summary>
+          <p data-i18n="faq.a3">On reprogramme : autre créneau ou autre jour. Vous gardez la priorité selon disponibilité.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q4">Photos / vidéos ?</summary>
+          <p data-i18n="faq.a4">Selon le pack, photos incluses ou option vidéo HD. On peut décider le jour même.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section" aria-label="Contact">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2 data-i18n="contact.title">Contact</h2>
+          <p data-i18n="contact.desc">Écrivez-nous sur WhatsApp (recommandé) ou par email. Réponse rapide.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 data-i18n="contact.infoTitle">Coordonnées</h3>
+          <p><span data-i18n="contact.addrLabel">Adresse</span> : <b>Lalla Takerkoust</b></p>
+          <p><span data-i18n="contact.phoneLabel">Téléphone</span> : <a href="tel:+212719864853">+212 719 864 853</a></p>
+          <p>Email : <a href="mailto:parapantmaroc@gmail.com">parapantmaroc@gmail.com</a></p>
+          <div class="form-actions">
+            <a class="btn btn-whatsapp" id="contactWhatsapp" href="#" target="_blank" rel="noopener" data-i18n="cta.whatsappNow">Contacter sur WhatsApp</a>
+            <a class="btn" href="#" id="contactMap" target="_blank" rel="noopener" data-i18n="cta.map">Voir l’adresse</a>
+          </div>
+          <div class="line"></div>
+          <div class="hint" data-i18n="contact.tip">Conseil: indiquez votre date, pack, et nombre de participants pour une confirmation rapide.</div>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="contact.quickTitle">Message rapide</h3>
+          <form class="form" id="contactForm">
+            <div class="field">
+              <label for="cName" data-i18n="form.name">Nom complet</label>
+              <input id="cName" name="cName" autocomplete="name" placeholder="Ex: Youssef" required />
+            </div>
+            <div class="field">
+              <label for="cMsg" data-i18n="form.message">Message</label>
+              <textarea id="cMsg" name="cMsg" placeholder="Bonjour, je voudrais des infos..."></textarea>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit" data-i18n="contact.send">Ouvrir WhatsApp</button>
+              <a class="btn" href="mailto:parapantmaroc@gmail.com" data-i18n="contact.email">Envoyer un email</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="pill"><span class="dot"></span><span data-i18n="footer.pill">Tandem parapente · Lalla Takerkoust</span></div>
+          <p style="margin:12px 0 0; color:var(--muted); line-height:1.7" data-i18n="footer.desc">
+            Site vitrine premium avec réservation rapide via WhatsApp. Les informations (packs/prix) peuvent être mises à jour à tout moment.
+          </p>
+          <div class="line"></div>
+          <small>© <span id="year"></span> Parapente Maroc</small>
+        </div>
+        <div>
+          <h3 style="margin:0; font-family:Outfit, system-ui, sans-serif" data-i18n="footer.linksTitle">Liens</h3>
+          <ul class="list">
+            <li><a href="#booking" data-i18n="nav.booking">Réserver</a></li>
+            <li><a href="#packs" data-i18n="nav.packs">Packs</a></li>
+            <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+          <div class="line"></div>
+          <small data-i18n="footer.note">Déploiement compatible Vercel (site statique).</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="float-wa" aria-label="Actions rapides">
+    <a id="floatingWhatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M19.11 17.26c-.27-.14-1.6-.79-1.85-.88-.25-.09-.44-.14-.62.14-.18.27-.71.88-.87 1.06-.16.18-.32.2-.59.07-.27-.14-1.14-.42-2.17-1.34-.8-.71-1.34-1.6-1.5-1.87-.16-.27-.02-.41.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.46.09-.18.05-.34-.02-.48-.07-.14-.62-1.5-.85-2.05-.22-.53-.45-.46-.62-.46-.16 0-.34-.02-.53-.02s-.48.07-.73.34c-.25.27-.96.94-.96 2.3s.98 2.67 1.12 2.85c.14.18 1.94 2.95 4.7 4.14.66.28 1.18.45 1.58.58.66.21 1.26.18 1.73.11.53-.08 1.6-.65 1.82-1.28.22-.62.22-1.16.16-1.28-.07-.11-.25-.18-.53-.32zM16.02 5.33c-5.78 0-10.48 4.7-10.48 10.48 0 1.85.49 3.65 1.42 5.24L5.33 26.67l5.77-1.52c1.53.84 3.27 1.28 5.02 1.28h.01c5.78 0 10.48-4.7 10.48-10.48 0-2.8-1.09-5.43-3.07-7.41-1.98-1.98-4.61-3.07-7.42-3.07zm0 19.31h-.01c-1.57 0-3.12-.42-4.48-1.22l-.32-.19-3.42.9.91-3.33-.21-.34c-.9-1.42-1.38-3.06-1.38-4.75 0-4.9 3.98-8.88 8.89-8.88 2.38 0 4.62.93 6.3 2.61 1.68 1.68 2.61 3.92 2.61 6.3 0 4.9-3.99 8.9-8.89 8.9z"/></svg>
+    </a>
+  </div>
+
+  <script>
+    const PHONE_E164 = "+212719864853";
+    const PHONE_WA = "212719864853";
+    const EMAIL = "parapantmaroc@gmail.com";
+    const MAP_QUERY = "Lalla Takerkoust";
+
+    const I18N = {
+      fr: {
+        "brand.name": "Parapente Maroc",
+        "brand.tagline": "Vols tandem premium · Lalla Takerkoust",
+        "drawer.ready": "Réservation rapide",
+        "nav.experiences": "Expériences",
+        "nav.packs": "Packs",
+        "nav.booking": "Réserver",
+        "nav.faq": "FAQ",
+        "nav.contact": "Contact",
+        "nav.whatsapp": "WhatsApp",
+        "hero.pill": "Sécurité · Encadrement · Sensations",
+        "hero.h1a": "Volez au-dessus de",
+        "hero.h1b": "Lalla Takerkoust",
+        "hero.h1c": ".",
+        "hero.lead": "Découvrez une expérience de parapente en tandem, pensée comme une prestation premium : briefing clair, pilotage fluide, et souvenir inoubliable.",
+        "cta.book": "Réserver une séance",
+        "cta.whatsappNow": "Contacter sur WhatsApp",
+        "cta.map": "Voir l’adresse",
+        "hero.hl1t": "Lieu",
+        "hero.hl2t": "Support",
+        "hero.hl2v": "FR / EN",
+        "hero.hl3t": "Réservation",
+        "hero.hl3v": "WhatsApp en 1 minute",
+        "hero.cardBadge": "Service premium",
+        "hero.cardLoc": "Atlas · Lac",
+        "hero.cardTitle": "Ce que vous obtenez",
+        "hero.cardDesc": "Une expérience claire, rassurante et spectaculaire, conçue pour les débutants comme pour les amateurs de sensations.",
+        "hero.li1t": "Briefing rapide & simple",
+        "hero.li1d": "Tout est expliqué en 2 minutes, sans stress.",
+        "hero.li2t": "Packs flexibles",
+        "hero.li2d": "Découverte, Premium, options photos/vidéos.",
+        "hero.li3t": "Réservation instantanée",
+        "hero.li3d": "WhatsApp pré-rempli avec votre demande.",
+        "exp.title": "Expériences",
+        "exp.desc": "Choisissez votre style de vol : découverte douce, panorama, ou sensations plus dynamiques (selon conditions météo).",
+        "exp.pill": "Briefing + équipement inclus",
+        "exp.c1t": "Vol Découverte",
+        "exp.c1d": "Idéal pour une première fois : mise en confiance, vol stable, vue sur le lac et l’Atlas.",
+        "exp.c1tag1": "Débutant",
+        "exp.c1tag2": "Panorama",
+        "exp.c1tag3": "Calme",
+        "exp.c2t": "Vol Panorama",
+        "exp.c2d": "Plus de temps en l’air pour profiter des paysages. Parfait pour photos/vidéos et souvenirs.",
+        "exp.c2tag1": "Souvenir",
+        "exp.c2tag2": "Photo/vidéo",
+        "exp.c2tag3": "Confort",
+        "exp.c3t": "Vol Sensations",
+        "exp.c3d": "Pour ceux qui veulent plus d’intensité : manœuvres douces et sensations, selon météo et sécurité.",
+        "exp.c3tag1": "Dynamique",
+        "exp.c3tag2": "Adrénaline",
+        "exp.c3tag3": "Sécurisé",
+        "packs.title": "Packs & tarifs",
+        "packs.desc": "Tarifs indicatifs (à confirmer). Vous pouvez réserver maintenant, et ajuster le pack/prix ensuite.",
+        "packs.from": "à partir de",
+        "packs.p1t": "Découverte",
+        "packs.bestFor1": "Première fois",
+        "packs.p1li1": "Briefing + équipement",
+        "packs.p1li2": "Vol ~10–15 min (selon conditions)",
+        "packs.p1li3": "Option photo/vidéo",
+        "packs.p2t": "Premium",
+        "packs.bestFor2": "Meilleur choix",
+        "packs.p2li1": "Vol ~20–30 min (selon conditions)",
+        "packs.p2li2": "Photos incluses",
+        "packs.p2li3": "Option vidéo HD",
+        "packs.p3t": "VIP Sunset",
+        "packs.bestFor3": "Coucher de soleil",
+        "packs.p3li1": "Créneau prioritaire (selon météo)",
+        "packs.p3li2": "Photo + vidéo incluses",
+        "packs.p3li3": "Accompagnement premium",
+        "packs.choose": "Choisir",
+        "packs.ask": "Demander",
+        "packs.note": "Les prix peuvent varier selon saison, disponibilité et options.",
+        "packs.note2": "Idéal pour un cadeau, une date spéciale ou un souvenir premium.",
+        "packs.note3": "Sous réserve de disponibilité et conditions météo.",
+        "booking.title": "Réserver une séance",
+        "booking.desc": "Remplissez le formulaire, puis envoyez votre demande sur WhatsApp en un clic (message pré-rempli).",
+        "booking.formTitle": "Votre demande",
+        "booking.alertTitle": "Parfait — demande prête.",
+        "booking.alertDesc": "Cliquez sur WhatsApp pour envoyer le message pré-rempli.",
+        "form.name": "Nom complet",
+        "form.phone": "Téléphone",
+        "form.date": "Date souhaitée",
+        "form.time": "Heure souhaitée",
+        "form.participants": "Participants",
+        "form.plan": "Pack",
+        "form.message": "Message",
+        "booking.hint": "Astuce: si vous n’êtes pas sûr du pack, choisissez “Premium” et on ajuste après.",
+        "booking.prepare": "Préparer le message",
+        "booking.sendWhatsApp": "Envoyer sur WhatsApp",
+        "booking.sendEmail": "Envoyer par email",
+        "plan.decouverte": "Découverte",
+        "plan.premium": "Premium",
+        "plan.vip": "VIP Sunset",
+        "booking.whatNextTitle": "Comment ça se passe ?",
+        "booking.whatNextDesc": "Après réception de votre demande, nous confirmons rapidement la météo, le créneau et le point de rendez-vous. Votre sécurité est prioritaire.",
+        "booking.step1": "1) Demande",
+        "booking.step2": "2) Confirmation",
+        "booking.step3": "3) Briefing",
+        "booking.step4": "4) Vol",
+        "booking.notice": "Les horaires peuvent bouger selon le vent. Nous proposons toujours une alternative (créneau différent ou autre jour).",
+        "booking.contactQuick": "Contact rapide",
+        "faq.title": "FAQ",
+        "faq.desc": "Questions fréquentes avant de réserver. Pour une réponse immédiate, WhatsApp est le plus rapide.",
+        "faq.q1": "Est-ce que c’est sûr ?",
+        "faq.a1": "La sécurité est la priorité. Le vol dépend des conditions météo et se fait uniquement si les conditions sont adaptées.",
+        "faq.q2": "Dois-je avoir de l’expérience ?",
+        "faq.a2": "Non. Le vol se fait en tandem avec un pilote. Un briefing simple vous explique tout avant le décollage.",
+        "faq.q3": "Et si la météo n’est pas bonne ?",
+        "faq.a3": "On reprogramme : autre créneau ou autre jour. Vous gardez la priorité selon disponibilité.",
+        "faq.q4": "Photos / vidéos ?",
+        "faq.a4": "Selon le pack, photos incluses ou option vidéo HD. On peut décider le jour même.",
+        "contact.title": "Contact",
+        "contact.desc": "Écrivez-nous sur WhatsApp (recommandé) ou par email. Réponse rapide.",
+        "contact.infoTitle": "Coordonnées",
+        "contact.addrLabel": "Adresse",
+        "contact.phoneLabel": "Téléphone",
+        "contact.tip": "Conseil: indiquez votre date, pack, et nombre de participants pour une confirmation rapide.",
+        "contact.quickTitle": "Message rapide",
+        "contact.send": "Ouvrir WhatsApp",
+        "contact.email": "Envoyer un email",
+        "footer.pill": "Tandem parapente · Lalla Takerkoust",
+        "footer.desc": "Site vitrine premium avec réservation rapide via WhatsApp. Les informations (packs/prix) peuvent être mises à jour à tout moment.",
+        "footer.linksTitle": "Liens",
+        "footer.note": "Déploiement compatible Vercel (site statique)."
+      },
+      en: {
+        "brand.name": "Paragliding Morocco",
+        "brand.tagline": "Premium tandem flights · Lalla Takerkoust",
+        "drawer.ready": "Quick booking",
+        "nav.experiences": "Experiences",
+        "nav.packs": "Packages",
+        "nav.booking": "Book",
+        "nav.faq": "FAQ",
+        "nav.contact": "Contact",
+        "nav.whatsapp": "WhatsApp",
+        "hero.pill": "Safety · Guidance · Sensations",
+        "hero.h1a": "Fly above",
+        "hero.h1b": "Lalla Takerkoust",
+        "hero.h1c": ".",
+        "hero.lead": "A premium tandem paragliding experience: clear briefing, smooth flying, and unforgettable memories.",
+        "cta.book": "Book a session",
+        "cta.whatsappNow": "Contact on WhatsApp",
+        "cta.map": "View location",
+        "hero.hl1t": "Location",
+        "hero.hl2t": "Languages",
+        "hero.hl2v": "FR / EN",
+        "hero.hl3t": "Booking",
+        "hero.hl3v": "WhatsApp in 1 minute",
+        "hero.cardBadge": "Premium service",
+        "hero.cardLoc": "Atlas · Lake",
+        "hero.cardTitle": "What you get",
+        "hero.cardDesc": "A clear, reassuring and spectacular experience for first-timers and thrill seekers alike.",
+        "hero.li1t": "Simple briefing",
+        "hero.li1d": "Everything explained in 2 minutes, stress-free.",
+        "hero.li2t": "Flexible packages",
+        "hero.li2d": "Discovery, Premium, photo/video options.",
+        "hero.li3t": "Instant booking",
+        "hero.li3d": "Pre-filled WhatsApp message with your request.",
+        "exp.title": "Experiences",
+        "exp.desc": "Choose your flight style: gentle discovery, panoramic, or more dynamic (weather-dependent).",
+        "exp.pill": "Briefing + gear included",
+        "exp.c1t": "Discovery Flight",
+        "exp.c1d": "Perfect for your first time: confidence, stable flight, lake & Atlas views.",
+        "exp.c1tag1": "Beginner",
+        "exp.c1tag2": "Panorama",
+        "exp.c1tag3": "Smooth",
+        "exp.c2t": "Panorama Flight",
+        "exp.c2d": "More airtime to enjoy the scenery. Great for photos/videos and memories.",
+        "exp.c2tag1": "Memories",
+        "exp.c2tag2": "Photo/video",
+        "exp.c2tag3": "Comfort",
+        "exp.c3t": "Thrill Flight",
+        "exp.c3d": "For extra intensity: gentle maneuvers and sensations, weather and safety permitting.",
+        "exp.c3tag1": "Dynamic",
+        "exp.c3tag2": "Adrenaline",
+        "exp.c3tag3": "Safe",
+        "packs.title": "Packages & pricing",
+        "packs.desc": "Indicative prices (to confirm). You can book now and adjust package/price later.",
+        "packs.from": "from",
+        "packs.p1t": "Discovery",
+        "packs.bestFor1": "First time",
+        "packs.p1li1": "Briefing + gear",
+        "packs.p1li2": "Flight ~10–15 min (conditions apply)",
+        "packs.p1li3": "Photo/video option",
+        "packs.p2t": "Premium",
+        "packs.bestFor2": "Best value",
+        "packs.p2li1": "Flight ~20–30 min (conditions apply)",
+        "packs.p2li2": "Photos included",
+        "packs.p2li3": "HD video option",
+        "packs.p3t": "VIP Sunset",
+        "packs.bestFor3": "Sunset slot",
+        "packs.p3li1": "Priority slot (weather-dependent)",
+        "packs.p3li2": "Photo + video included",
+        "packs.p3li3": "Premium assistance",
+        "packs.choose": "Select",
+        "packs.ask": "Ask",
+        "packs.note": "Prices may vary by season, availability and options.",
+        "packs.note2": "Ideal as a gift, special date, or premium memory.",
+        "packs.note3": "Subject to availability and weather conditions.",
+        "booking.title": "Book a session",
+        "booking.desc": "Fill the form, then send your request on WhatsApp in one click (pre-filled message).",
+        "booking.formTitle": "Your request",
+        "booking.alertTitle": "Perfect — ready to send.",
+        "booking.alertDesc": "Tap WhatsApp to send the pre-filled message.",
+        "form.name": "Full name",
+        "form.phone": "Phone",
+        "form.date": "Preferred date",
+        "form.time": "Preferred time",
+        "form.participants": "Participants",
+        "form.plan": "Package",
+        "form.message": "Message",
+        "booking.hint": "Tip: if unsure, choose “Premium” and we’ll adjust later.",
+        "booking.prepare": "Prepare message",
+        "booking.sendWhatsApp": "Send on WhatsApp",
+        "booking.sendEmail": "Send by email",
+        "plan.decouverte": "Discovery",
+        "plan.premium": "Premium",
+        "plan.vip": "VIP Sunset",
+        "booking.whatNextTitle": "What happens next?",
+        "booking.whatNextDesc": "After receiving your request, we quickly confirm weather, time slot and meeting point. Safety comes first.",
+        "booking.step1": "1) Request",
+        "booking.step2": "2) Confirm",
+        "booking.step3": "3) Briefing",
+        "booking.step4": "4) Flight",
+        "booking.notice": "Times may shift with wind. We always propose an alternative slot or day.",
+        "booking.contactQuick": "Quick contact",
+        "faq.title": "FAQ",
+        "faq.desc": "Common questions before booking. For an instant answer, WhatsApp is fastest.",
+        "faq.q1": "Is it safe?",
+        "faq.a1": "Safety is the priority. Flights depend on weather and only happen when conditions are suitable.",
+        "faq.q2": "Do I need experience?",
+        "faq.a2": "No. It’s a tandem flight with a pilot. A short briefing explains everything before takeoff.",
+        "faq.q3": "What if the weather is bad?",
+        "faq.a3": "We reschedule: another slot or another day. You keep priority depending on availability.",
+        "faq.q4": "Photos / videos?",
+        "faq.a4": "Depending on the package, photos may be included and HD video is optional. You can decide on the day.",
+        "contact.title": "Contact",
+        "contact.desc": "Message us on WhatsApp (recommended) or by email. Fast reply.",
+        "contact.infoTitle": "Details",
+        "contact.addrLabel": "Address",
+        "contact.phoneLabel": "Phone",
+        "contact.tip": "Tip: include your date, package and number of participants for a quick confirmation.",
+        "contact.quickTitle": "Quick message",
+        "contact.send": "Open WhatsApp",
+        "contact.email": "Send an email",
+        "footer.pill": "Tandem paragliding · Lalla Takerkoust",
+        "footer.desc": "Premium showcase website with WhatsApp quick booking. Packages/prices can be updated anytime.",
+        "footer.linksTitle": "Links",
+        "footer.note": "Vercel-compatible deployment (static site)."
+      }
+    };
+
+    function qs(sel, root=document){ return root.querySelector(sel); }
+    function qsa(sel, root=document){ return Array.from(root.querySelectorAll(sel)); }
+
+    function setLang(lang){
+      const safe = (lang === "en") ? "en" : "fr";
+      localStorage.setItem("pm_lang", safe);
+      document.documentElement.lang = safe;
+      qs("#langFr").setAttribute("aria-pressed", safe === "fr" ? "true" : "false");
+      qs("#langEn").setAttribute("aria-pressed", safe === "en" ? "true" : "false");
+      qsa("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        const val = I18N[safe][key];
+        if (typeof val === "string") el.textContent = val;
+      });
+      qsa("#plan option").forEach(opt => {
+        const key = opt.getAttribute("data-i18n");
+        if (!key) return;
+        const val = I18N[safe][key];
+        if (typeof val === "string") opt.textContent = val;
+      });
+      refreshStaticLinks();
+    }
+
+    function waUrl(text){
+      const msg = encodeURIComponent(text || "");
+      return `https://wa.me/${PHONE_WA}?text=${msg}`;
+    }
+
+    function planLabel(value){
+      if (value === "vip") return I18N[document.documentElement.lang]["plan.vip"];
+      if (value === "premium") return I18N[document.documentElement.lang]["plan.premium"];
+      return I18N[document.documentElement.lang]["plan.decouverte"];
+    }
+
+    function buildBookingMessage(values){
+      const lang = document.documentElement.lang || "fr";
+      const header = (lang === "en")
+        ? "Hello! I'd like to book a tandem paragliding session."
+        : "Bonjour ! Je souhaite réserver une séance de parapente en tandem.";
+      const lines = [
+        header,
+        "",
+        `${lang === "en" ? "Name" : "Nom"}: ${values.fullName || "-"}`,
+        `${lang === "en" ? "Phone" : "Téléphone"}: ${values.phone || "-"}`,
+        `${lang === "en" ? "Date" : "Date"}: ${values.date || "-"}`,
+        `${lang === "en" ? "Time" : "Heure"}: ${values.time || "-"}`,
+        `${lang === "en" ? "Participants" : "Participants"}: ${values.participants || "-"}`,
+        `${lang === "en" ? "Package" : "Pack"}: ${planLabel(values.plan || "premium")}`,
+      ];
+      if (values.message && values.message.trim()){
+        lines.push("", `${lang === "en" ? "Message" : "Message"}: ${values.message.trim()}`);
+      }
+      lines.push("", `${lang === "en" ? "Location" : "Lieu"}: ${MAP_QUERY}`);
+      return lines.join("\n");
+    }
+
+    function refreshStaticLinks(){
+      const lang = document.documentElement.lang || "fr";
+      const quick = (lang === "en")
+        ? "Hello! I’d like information about tandem paragliding at Lalla Takerkoust."
+        : "Bonjour ! Je voudrais des informations sur le parapente en tandem à Lalla Takerkoust.";
+
+      const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(MAP_QUERY)}`;
+      qs("#mapLink").href = mapUrl;
+      qs("#contactMap").href = mapUrl;
+      qs("#mapLink").setAttribute("aria-label", MAP_QUERY);
+      qs("#contactMap").setAttribute("aria-label", MAP_QUERY);
+
+      const links = ["#navWhatsapp", "#heroWhatsapp", "#drawerWhatsapp", "#contactWhatsapp", "#floatingWhatsapp", "#inlineWhatsapp"];
+      links.forEach(id => {
+        const el = qs(id);
+        if (!el) return;
+        el.href = waUrl(quick);
+      });
+    }
+
+    function openDrawer(open){
+      const drawer = qs("#drawer");
+      drawer.setAttribute("aria-hidden", open ? "false" : "true");
+    }
+
+    function serializeForm(form){
+      const fd = new FormData(form);
+      return Object.fromEntries(fd.entries());
+    }
+
+    function setupPlanShortcuts(){
+      qsa("[data-plan]").forEach(a => {
+        a.addEventListener("click", () => {
+          const p = a.getAttribute("data-plan");
+          const plan = qs("#plan");
+          if (plan && p) plan.value = p;
+        }, { passive: true });
+      });
+
+      qsa(".wa-plan").forEach(a => {
+        const p = a.getAttribute("data-plan") || "premium";
+        const lang = document.documentElement.lang || "fr";
+        const msg = (lang === "en")
+          ? `Hello! I'd like info about the ${planLabel(p)} package in Lalla Takerkoust.`
+          : `Bonjour ! Je voudrais des infos sur le pack ${planLabel(p)} à Lalla Takerkoust.`;
+        a.href = waUrl(msg);
+      });
+    }
+
+    function setupBooking(){
+      const form = qs("#bookingForm");
+      const alert = qs("#bookingAlert");
+      const wa = qs("#bookingWhatsapp");
+      const email = qs("#bookingEmail");
+      const date = qs("#date");
+      if (date){
+        const now = new Date();
+        const yyyy = String(now.getFullYear());
+        const mm = String(now.getMonth()+1).padStart(2, "0");
+        const dd = String(now.getDate()).padStart(2, "0");
+        date.min = `${yyyy}-${mm}-${dd}`;
+      }
+
+      function updateLinks(values){
+        const msg = buildBookingMessage(values);
+        wa.href = waUrl(msg);
+        const subject = encodeURIComponent(document.documentElement.lang === "en" ? "Paragliding booking request" : "Demande de réservation parapente");
+        const body = encodeURIComponent(msg);
+        email.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
+      }
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const values = serializeForm(form);
+        updateLinks(values);
+        alert.style.display = "block";
+        alert.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+
+      ["input", "change"].forEach(evt => {
+        form.addEventListener(evt, () => {
+          const values = serializeForm(form);
+          updateLinks(values);
+        }, { passive: true });
+      });
+
+      updateLinks({ fullName: "", phone: "", date: "", time: "", participants: "1", plan: "premium", message: "" });
+    }
+
+    function setupContact(){
+      const form = qs("#contactForm");
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = (qs("#cName").value || "").trim();
+        const msg = (qs("#cMsg").value || "").trim();
+        const lang = document.documentElement.lang || "fr";
+        const base = (lang === "en")
+          ? `Hello! My name is ${name || "—"}. I'd like information about tandem paragliding at Lalla Takerkoust.`
+          : `Bonjour ! Je m'appelle ${name || "—"}. Je voudrais des informations sur le parapente en tandem à Lalla Takerkoust.`;
+        const full = msg ? `${base}\n\n${lang === "en" ? "Message" : "Message"}: ${msg}` : base;
+        window.open(waUrl(full), "_blank", "noopener");
+      });
+    }
+
+    function setupMobileMenu(){
+      qs("#openDrawer").addEventListener("click", () => openDrawer(true));
+      qs("#closeDrawer").addEventListener("click", () => openDrawer(false));
+      qs("#drawerBackdrop").addEventListener("click", () => openDrawer(false));
+      qsa(".drawer-panel .menu a").forEach(a => a.addEventListener("click", () => openDrawer(false), { passive: true }));
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") openDrawer(false);
+      });
+    }
+
+    (function init(){
+      qs("#year").textContent = String(new Date().getFullYear());
+      qs("#inlineWhatsapp").textContent = PHONE_E164;
+      qs("#inlineWhatsapp").href = waUrl("Bonjour !");
+
+      qs("#langFr").addEventListener("click", () => setLang("fr"));
+      qs("#langEn").addEventListener("click", () => setLang("en"));
+      const stored = localStorage.getItem("pm_lang");
+      setLang(stored === "en" ? "en" : "fr");
+
+      setupMobileMenu();
+      setupPlanShortcuts();
+      setupBooking();
+      setupContact();
+      refreshStaticLinks();
+    })();
+  </script>
+</body>
+</html>
